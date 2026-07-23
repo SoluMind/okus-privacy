@@ -2,17 +2,19 @@
 
 Last updated: 23 July 2026
 
-OKUS does not collect, store, or transmit any personal data.
+OKUS does not collect your name, email address, or any account details. There are no accounts in OKUS.
 
-The app works entirely offline. All dish information and images are bundled inside the app itself. OKUS makes no network requests and has no servers.
+**Dish content is offline.** All dish information and images are bundled inside the app. Looking up a dish requires no internet connection and sends nothing to us.
 
-**What we don't collect:** no accounts, no names, no email addresses, no location, no analytics, no advertising identifiers, no crash reporting, no usage tracking.
+**Anonymous usage analytics.** OKUS uses PostHog to understand how the app is used so we can improve it. This records which screens you open and which kinds of dishes are viewed or saved (country and category only — never the specific dish). Each install is given a random identifier that is not linked to you. PostHog also derives an approximate country from your IP address.
 
-**Saved dishes** are stored only on your device. They are never uploaded anywhere. Deleting the app deletes them.
+**What we never collect:** names, email addresses, precise location, advertising identifiers, contacts, photos, or anything you type.
 
-**Third parties:** OKUS shares no data with anyone, because it collects none.
+**Saved dishes** are stored only on your device. They are never uploaded. Deleting the app deletes them.
 
-**Children:** OKUS collects no data from anyone, including children under 13.
+**Where data goes.** Analytics data is processed by PostHog and stored in the European Union. We do not sell data or share it with advertisers.
+
+**Children:** OKUS is not directed at children under 13.
 
 **Changes:** any future update to this policy will appear on this page.
 
